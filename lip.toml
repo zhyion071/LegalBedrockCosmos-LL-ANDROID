@@ -1,1 +1,16 @@
+format = 4
+id = "https://github.com/zhyion071/LegalBedrockCosmos-LL-ANDROID/"
+version = "3.3.5"
 
+[info]
+name = "Uranium Client"
+description = "Adds new capes and skinpacks"
+tags = ["qol, cosmetics"]
+
+[[variants.""]]
+side = "client"
+platform = "android-arm64"
+
+[[variants."".assets]]
+type = "mcmod"
+urls = ["https://{{id}}/releases/download/v{{version}}/LegalBedrockCosmos-LL.mcmod"]
