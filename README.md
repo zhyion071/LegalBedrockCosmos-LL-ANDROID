@@ -13,8 +13,7 @@
 
 ## How to access the skinpacks
 
-- Equip a classic skin 
--# NOT A CHARACTER CREATOR SKIN
+- Equip a classic skin NOT A CHARACTER CREATOR SKIN
 
 - Leave the classic skin dressing tab
 
