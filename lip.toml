@@ -13,4 +13,4 @@ platform = "android-arm64"
 
 [[variants."".assets]]
 type = "mcmod"
-urls = ["https://{{id}}/releases/download/v{{version}}/LegalBedrockCosmos-LL.mcmod"]
+urls = ["https://{{id}}/releases/download/{{version}}/LegalBedrockCosmos-LL.mcmod"]
