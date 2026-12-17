@@ -3,7 +3,7 @@
 
 ## How to use
 
-- Install [LeviLaunchroid 1.7.3](https://github.com/LiteLDev/LeviLauncher-Android/releases)
+- Install [LeviLaunchroid 1.7.8](https://github.com/LiteLDev/LeviLauncher-Android/releases)
 
 - Download the Legal-Bedrock-Cosmos MCMOD in releases
 
